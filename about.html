@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Future Steps Homes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        .about-hero {
+            height: 50vh;
+            background: linear-gradient(rgba(0, 31, 63, 0.8), rgba(0, 31, 63, 0.8)), url('assets/images/MxN3t7VYM8RS.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding-top: 80px;
+        }
+        .about-content { padding: 80px 0; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .about-img img { width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        
+        .ceo-section { padding: 100px 0; background: #f4f4f4; }
+        .ceo-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 60px; align-items: center; }
+        .ceo-img img { width: 100%; border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.2); border: 5px solid white; }
+        .ceo-speech { position: relative; padding: 40px; background: white; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+        .ceo-speech i.quote-icon { position: absolute; top: 20px; left: 20px; font-size: 3rem; color: #ff851b; opacity: 0.2; }
+        .ceo-name { margin-top: 20px; color: #001f3f; font-weight: bold; font-size: 1.5rem; }
+        .ceo-title { color: #ff851b; font-weight: 600; }
+
+        @media (max-width: 768px) { 
+            .about-grid, .ceo-grid { grid-template-columns: 1fr; } 
+            .ceo-grid { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="Logo">
+                <span>Future Steps Homes</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="about-hero">
+        <div class="container" data-aos="fade-up">
+            <h1>About Future Steps Homes</h1>
+            <p>Your Trusted Partner in Real Estate Excellence.</p>
+        </div>
+    </section>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <h2>Our Mission</h2>
+                    <p>At Future Steps Homes, we are dedicated to providing high-quality real estate solutions that empower individuals and families to secure their future. We specialize in property listing, estate management, and portfolio development.</p>
+                    <p>Our team ensures that every client receives personalized attention and expert guidance in choosing the right property. We believe that everyone deserves a place to call home, and we are here to make that a reality.</p>
+                    <div style="margin-top: 30px;">
+                        <a href="properties.html" class="btn primary-btn">Explore Properties</a>
+                    </div>
+                </div>
+                <div class="about-img" data-aos="fade-left">
+                    <img src="assets/images/V8cy4GDZU77r.jpg" alt="Modern Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ceo-section">
+        <div class="container">
+            <div class="ceo-grid">
+                <div class="ceo-img" data-aos="zoom-in">
+                    <img src="assets/images/ceo.jpg" alt="CEO of Future Steps Homes">
+                </div>
+                <div class="ceo-speech" data-aos="fade-left">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <h2 style="margin-bottom: 20px; color: #001f3f;">A Message from our CEO</h2>
+                    <p style="font-style: italic; font-size: 1.1rem; color: #555; line-height: 1.8;">
+                        "Welcome to Future Steps Homes. Our journey began with a simple vision: to bridge the gap between dreams and reality in the real estate sector. We understand that buying a property is more than just a transaction; it's a step towards securing your future and building a legacy. 
+                        <br><br>
+                        We pride ourselves on integrity, transparency, and excellence. Every plot of land we offer and every estate we manage is handled with the utmost professionalism. Our goal is to ensure that your investment today yields remarkable returns tomorrow. Thank you for trusting us with your future steps."
+                    </p>
+                    <div class="ceo-name">Chizoba</div>
+                    <div class="ceo-title">CEO & Founder, Future Steps Homes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values" style="padding: 100px 0; background: white;">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Core Values</h2>
+            <div class="property-grid">
+                <div class="property-card" style="padding: 40px; text-align: center;" data-aos="fade-up">
+                    <i class="fas fa-star fa-3x" style="color: #ff851b; margin-bottom: 20px;"></i>
+                    <h3>Integrity</h3>
+                    <p>We maintain the highest standards of honesty and transparency in all our dealings.</p>
+                </div>
+                <div class="property-card" style="padding: 40px; text-align: center;" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-users fa-3x" style="color: #ff851b; margin-bottom: 20px;"></i>
+                    <h3>Client-Centric</h3>
+                    <p>Our clients are at the heart of everything we do. Your satisfaction is our priority.</p>
+                </div>
+                <div class="property-card" style="padding: 40px; text-align: center;" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-award fa-3x" style="color: #ff851b; margin-bottom: 20px;"></i>
+                    <h3>Excellence</h3>
+                    <p>We strive for excellence in every property we list and every service we provide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Future Steps Homes. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
